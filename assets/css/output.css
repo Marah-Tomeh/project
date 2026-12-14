@@ -315,8 +315,14 @@
     border-style: var(--tw-border-style);
     border-width: 2px;
   }
+  .border-\[\#2DE2E6\] {
+    border-color: #2DE2E6;
+  }
   .border-\[\#3A3380\] {
     border-color: #3A3380;
+  }
+  .border-\[\#\] {
+    border-color: #;
   }
   .border-secondary {
     border-color: var(--color-secondary);
@@ -339,6 +345,9 @@
   .bg-\[\#FF8A3D\] {
     background-color: #FF8A3D;
   }
+  .bg-\[\#\] {
+    background-color: #;
+  }
   .bg-amber-300 {
     background-color: var(--color-amber-300);
   }
@@ -351,6 +360,9 @@
   .p-2\.5 {
     padding: calc(var(--spacing) * 2.5);
   }
+  .p-4 {
+    padding: calc(var(--spacing) * 4);
+  }
   .p-6 {
     padding: calc(var(--spacing) * 6);
   }
@@ -359,6 +371,9 @@
   }
   .p-20 {
     padding: calc(var(--spacing) * 20);
+  }
+  .p-\[80px\] {
+    padding: 80px;
   }
   .px-3 {
     padding-inline: calc(var(--spacing) * 3);
@@ -381,6 +396,9 @@
   .py-3\.5 {
     padding-block: calc(var(--spacing) * 3.5);
   }
+  .py-4 {
+    padding-block: calc(var(--spacing) * 4);
+  }
   .py-6 {
     padding-block: calc(var(--spacing) * 6);
   }
@@ -398,6 +416,9 @@
   }
   .py-\[80px\] {
     padding-block: 80px;
+  }
+  .text-center {
+    text-align: center;
   }
   .text-6xl {
     font-size: var(--text-6xl);
@@ -422,9 +443,16 @@
   .text-\[32px\] {
     font-size: 32px;
   }
+  .text-\[44px\] {
+    font-size: 44px;
+  }
   .leading-5 {
     --tw-leading: calc(var(--spacing) * 5);
     line-height: calc(var(--spacing) * 5);
+  }
+  .leading-\[53px\] {
+    --tw-leading: 53px;
+    line-height: 53px;
   }
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
@@ -433,6 +461,10 @@
   .font-semibold {
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
+  }
+  .tracking-\[-0\.5px\] {
+    --tw-tracking: -0.5px;
+    letter-spacing: -0.5px;
   }
   .text-\[\#0F0B2E\] {
     color: #0F0B2E;
@@ -445,6 +477,9 @@
   }
   .text-\[\#F5F3FF\] {
     color: #F5F3FF;
+  }
+  .text-\[\#\] {
+    color: #;
   }
   .text-secondary {
     color: var(--color-secondary);
@@ -465,6 +500,9 @@
   @media (width >= 40rem) {
     .sm\:flex {
       display: flex;
+    }
+    .sm\:hidden {
+      display: none;
     }
   }
   @media (width >= 48rem) {
@@ -500,6 +538,12 @@
     }
   }
   @media (width >= 64rem) {
+    .lg\:flex {
+      display: flex;
+    }
+    .lg\:grid {
+      display: grid;
+    }
     .lg\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -541,6 +585,10 @@
   syntax: "*";
   inherits: false;
 }
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
 @property --tw-outline-style {
   syntax: "*";
   inherits: false;
@@ -557,6 +605,7 @@
       --tw-border-style: solid;
       --tw-leading: initial;
       --tw-font-weight: initial;
+      --tw-tracking: initial;
       --tw-outline-style: solid;
     }
   }
